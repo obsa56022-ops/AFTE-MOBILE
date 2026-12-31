@@ -1,0 +1,11 @@
+AFTE ELECTRONICS CENTER - START HERE
+
+1. All files are together in this folder.
+2. Open schema.sql and run it in the Supabase SQL Editor.
+3. Create an administrator account in Supabase Authentication.
+4. Confirm the Auth user UUID matches the ID in make-super-admin.sql, then run make-super-admin.sql.
+5. Edit config.js and set your Supabase project URL, publishable/anon key, and WhatsApp business number.
+6. Open index.html through a local web server or deploy the folder to Vercel.
+7. Admin sign-in page: admin-login.html.
+
+Note: admin.css and responsive.css are retained as separate files; the current main styling is in style.css. Replace the WhatsApp placeholder before publishing.

@@ -16,9 +16,9 @@ A responsive electronics product-catalogue website with a Supabase-backed admin 
 ## 1. Create Supabase project
 
 1. Create a new Supabase project.
-2. Open **SQL Editor** and run `sql/schema.sql`.
+2. Open **SQL Editor** and run `schema.sql`.
 3. In **Project Settings → API**, copy the Project URL and anon/public key.
-4. Edit `assets/js/config.js` and replace `YOUR_SUPABASE_PROJECT_URL`, `YOUR_SUPABASE_ANON_KEY`, and `2519XXXXXXXX` with your actual values.
+4. Edit `config.js` and replace `YOUR_SUPABASE_PROJECT_URL`, `YOUR_SUPABASE_ANON_KEY`, and `2519XXXXXXXX` with your actual values.
 5. Never put the Supabase `service_role` key in browser JavaScript or commit it to GitHub.
 
 ## 2. Create the first administrator
@@ -46,7 +46,7 @@ Open `http://localhost:8000`. Or deploy the folder to Vercel as a static site. N
 
 ## 4. Configure WhatsApp
 
-In `assets/js/config.js`, set `WHATSAPP_NUMBER` to the store's international number with digits only (country code included; no `+`, spaces or leading local zero). Example format: `2519XXXXXXXX`.
+In `config.js`, set `WHATSAPP_NUMBER` to the store's international number with digits only (country code included; no `+`, spaces or leading local zero). Example format: `2519XXXXXXXX`.
 
 ## 5. Upload product images
 

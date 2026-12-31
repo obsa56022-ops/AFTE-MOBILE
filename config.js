@@ -1,5 +1,5 @@
 /* Add your Supabase project values here. Never put a service_role key in frontend code. */
-window.AFTE_CONFIG = { SUPABASE_URL: 'YOUR_SUPABASE_PROJECT_URL', SUPABASE_ANON_KEY: 'YOUR_SUPABASE_ANON_KEY', WHATSAPP_NUMBER: '2519XXXXXXXX' };
+window.AFTE_CONFIG = { SUPABASE_URL: 'https://wlmwrcutxacsjcumdbqw.supabase.co', SUPABASE_ANON_KEY: 'sb_publishable_auQ_6SjAZWFCAfUwmryMFA_6hUrzRk5', WHATSAPP_NUMBER: '2519XXXXXXXX' };
 window.db = null;
 if (window.supabase && !window.AFTE_CONFIG.SUPABASE_URL.startsWith('YOUR_')) {
   window.db = window.supabase.createClient(window.AFTE_CONFIG.SUPABASE_URL, window.AFTE_CONFIG.SUPABASE_ANON_KEY);
